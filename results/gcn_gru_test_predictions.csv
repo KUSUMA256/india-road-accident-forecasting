@@ -1,0 +1,37 @@
+State,Actual_Risk_Label,Predicted_Risk_Label,Actual_Risk,Predicted_Risk
+Andaman & Nicobar Islands,0,0,Low,Low
+Andhra Pradesh,2,2,High,High
+Arunachal Pradesh,0,0,Low,Low
+Assam,1,1,Medium,Medium
+Bihar,1,1,Medium,Medium
+Chandigarh,0,0,Low,Low
+Chhattisgarh,2,2,High,High
+Dadra & Nagar Haveli and Daman & Diu,0,1,Low,Medium
+Delhi,1,1,Medium,Medium
+Goa,1,1,Medium,Medium
+Gujarat,2,2,High,High
+Haryana,1,2,Medium,High
+Himachal Pradesh,1,1,Medium,Medium
+Jammu & Kashmir,1,1,Medium,Medium
+Jharkhand,1,2,Medium,High
+Karnataka,2,2,High,High
+Kerala,2,2,High,High
+Ladakh,0,0,Low,Low
+Lakshadweep,0,0,Low,Low
+Madhya Pradesh,2,2,High,High
+Maharashtra,2,2,High,High
+Manipur,0,0,Low,Low
+Meghalaya,0,0,Low,Low
+Mizoram,0,0,Low,Low
+Nagaland,0,0,Low,Low
+Odisha,1,2,Medium,High
+Puducherry,1,2,Medium,High
+Punjab,1,1,Medium,Medium
+Rajasthan,2,2,High,High
+Sikkim,0,0,Low,Low
+Tamil Nadu,2,2,High,High
+Telangana,2,2,High,High
+Tripura,0,0,Low,Low
+Uttar Pradesh,2,2,High,High
+Uttarakhand,1,1,Medium,Medium
+West Bengal,2,1,High,Medium

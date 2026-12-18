@@ -1,0 +1,27 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Model files
+models_saved/
+*.pkl
+*.pth
+*.pt
+*.joblib
+
+# Large datasets
+dataset/raw/
+dataset/external/
+
+# Temporary files
+.ipynb_checkpoints/
+*.log
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example

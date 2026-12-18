@@ -1,0 +1,37 @@
+State,Node_ID,Degree
+Andaman & Nicobar Islands,0,0
+Andhra Pradesh,1,6
+Arunachal Pradesh,2,2
+Assam,3,7
+Bihar,4,3
+Chandigarh,5,2
+Chhattisgarh,6,7
+Dadra & Nagar Haveli and Daman & Diu,7,2
+Delhi,8,2
+Goa,9,2
+Gujarat,10,4
+Haryana,11,6
+Himachal Pradesh,12,5
+Jammu & Kashmir,13,3
+Jharkhand,14,5
+Karnataka,15,6
+Kerala,16,3
+Ladakh,17,1
+Lakshadweep,18,0
+Madhya Pradesh,19,5
+Maharashtra,20,7
+Manipur,21,3
+Meghalaya,22,1
+Mizoram,23,3
+Nagaland,24,3
+Odisha,25,4
+Puducherry,26,3
+Punjab,27,5
+Rajasthan,28,5
+Sikkim,29,1
+Tamil Nadu,30,4
+Telangana,31,4
+Tripura,32,2
+Uttar Pradesh,33,9
+Uttarakhand,34,2
+West Bengal,35,5

@@ -1,0 +1,37 @@
+State,OpenCity_Accidents,NCRB_Accidents,_merge,Difference,Absolute_Difference,Percentage_Difference,Discrepancy_Category
+Andaman & Nicobar Islands,143.0,25,both,118.0,118.0,472.0,High Difference
+Andhra Pradesh,19949.0,19949,both,0.0,0.0,0.0,Very Low Difference
+Arunachal Pradesh,287.0,233,both,54.0,54.0,23.17596566523605,High Difference
+Assam,7421.0,7421,both,0.0,0.0,0.0,Very Low Difference
+Bihar,11014.0,11014,both,0.0,0.0,0.0,Very Low Difference
+Chandigarh,182.0,182,both,0.0,0.0,0.0,Very Low Difference
+Chhattisgarh,13468.0,13469,both,-1.0,1.0,0.007424456158586383,Very Low Difference
+Dadra & Nagar Haveli and Daman & Diu,182.0,183,both,-1.0,1.0,0.546448087431694,Very Low Difference
+Delhi,5834.0,5715,both,119.0,119.0,2.0822397200349956,Low Difference
+Goa,2846.0,2847,both,-1.0,1.0,0.035124692658939236,Very Low Difference
+Gujarat,16349.0,16349,both,0.0,0.0,0.0,Very Low Difference
+Haryana,10463.0,11083,both,-620.0,620.0,5.594153207615267,Moderate Difference
+Himachal Pradesh,2253.0,2255,both,-2.0,2.0,0.08869179600886917,Very Low Difference
+J & K #,6298.0,6300,both,-2.0,2.0,0.031746031746031744,Very Low Difference
+Jharkhand,5315.0,5316,both,-1.0,1.0,0.018811136192626032,Very Low Difference
+Karnataka,43440.0,43439,both,1.0,1.0,0.0023020787771357537,Very Low Difference
+Kerala,48091.0,45981,both,2110.0,2110.0,4.588851917096192,Low Difference
+Ladakh,289.0,289,both,0.0,0.0,0.0,Very Low Difference
+Lakshadweep,1.0,1,both,0.0,0.0,0.0,Very Low Difference
+Madhya Pradesh,55327.0,54763,both,564.0,564.0,1.0298924456293483,Low Difference
+Maharashtra,35243.0,31347,both,3896.0,3896.0,12.42862155868185,Moderate Difference
+Manipur,398.0,398,both,0.0,0.0,0.0,Very Low Difference
+Meghalaya,223.0,232,both,-9.0,9.0,3.8793103448275863,Low Difference
+Mizoram,106.0,47,both,59.0,59.0,125.53191489361701,High Difference
+Nagaland,303.0,35,both,268.0,268.0,765.7142857142858,High Difference
+Odisha,11992.0,11989,both,3.0,3.0,0.025022937692885144,Very Low Difference
+Puducherry,1308.0,1308,both,0.0,0.0,0.0,Very Low Difference
+Punjab,6269.0,6276,both,-7.0,7.0,0.11153601019757808,Very Low Difference
+Rajasthan,24694.0,24861,both,-167.0,167.0,0.6717348457423273,Very Low Difference
+Sikkim,182.0,174,both,8.0,8.0,4.597701149425287,Low Difference
+Tamil Nadu,67213.0,67213,both,0.0,0.0,0.0,Very Low Difference
+Telangana,22903.0,22903,both,0.0,0.0,0.0,Very Low Difference
+Tripura,577.0,577,both,0.0,0.0,0.0,Very Low Difference
+Uttar Pradesh,44534.0,37764,both,6770.0,6770.0,17.927126363732658,Moderate Difference
+Uttarakhand,1691.0,1691,both,0.0,0.0,0.0,Very Low Difference
+West Bengal,13795.0,10400,both,3395.0,3395.0,32.64423076923077,High Difference
